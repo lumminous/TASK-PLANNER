@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "MySmartPlanner",
+    "slug": "mysmartplanner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
